@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr Shiv kr E-Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h1>Mr Shiv kr E-Shop</h1>
+      <button id="cartButton" class="cart-button">
+        Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Welcome to My E-Shop</h2>
+      <p>Hi, I am <strong>Mr Shiv kr</strong>, an <strong>AI Trainee</strong>.</p>
+      <p>Explore trusted electrical products for home and office.</p>
+      <div class="hero-tags">
+        <span>Fast Delivery</span>
+        <span>Best Price</span>
+        <span>Quality Checked</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <h3 class="section-title">Products</h3>
+    <section class="controls">
+      <input id="searchInput" type="text" placeholder="Search electrical items...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="lighting">Lighting</option>
+        <option value="wiring">Wiring</option>
+        <option value="switches">Switches</option>
+        <option value="tools">Tools</option>
+      </select>
+      <select id="sortBy">
+        <option value="default">Sort: Default</option>
+        <option value="lowToHigh">Price: Low to High</option>
+        <option value="highToLow">Price: High to Low</option>
+      </select>
+    </section>
+    <div id="productList" class="product-grid"></div>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="close-button">X</button>
+    </div>
+    <ul id="cartItems" class="cart-items"></ul>
+    <div class="cart-footer">
+      <p>Total: ₹<span id="cartTotal">0</span></p>
+      <button id="buyNow" class="buy-button">Buy Now</button>
+      <button id="clearCart" class="clear-button">Clear Cart</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Connect with us on social media</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=100089123456789" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.youtube.com/@randomeshopworld" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/shiv_shop_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/shiv-eshop-connect/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastMessage" class="toast-message">Added to cart</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
