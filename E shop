@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>शर्मा इलेक्ट्रिकल्स</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>शर्मा इलेक्ट्रिकल्स</h1>
+  <p>घर के सभी इलेक्ट्रिकल सामान उपलब्ध</p>
+</header>
+
+<nav>
+  <a href="#">होम</a>
+  <a href="#">प्रोडक्ट्स</a>
+  <a href="#">संपर्क</a>
+</nav>
+
+<section>
+  <h2>हमारे प्रोडक्ट्स</h2>
+
+  <div class="product">
+    <h3>LED बल्ब</h3>
+    <p>ऊर्जा बचाने वाला बल्ब</p>
+    <p>कीमत: ₹100</p>
+  </div>
+
+  <div class="product">
+    <h3>इलेक्ट्रिक वायर</h3>
+    <p>हाई क्वालिटी कॉपर वायर</p>
+    <p>कीमत: ₹50 / मीटर</p>
+  </div>
+
+  <div class="product">
+    <h3>स्विच बोर्ड</h3>
+    <p>मजबूत और टिकाऊ</p>
+    <p>कीमत: ₹200</p>
+  </div>
+
+</section>
+
+<section>
+  <h2>संपर्क करें</h2>
+  <p>📞 मोबाइल: 9876543210</p>
+  <p>📍 पता: पुणे, महाराष्ट्र</p>
+</section>
+
+<footer>
+  <p>© 2026 शर्मा इलेक्ट्रिकल्स</p>
+</footer>
+
+</body>
+</html>
